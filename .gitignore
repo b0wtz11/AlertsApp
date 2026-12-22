@@ -1,3 +1,7 @@
 __pycache__/
 *.pyc
 build/*/localpycs/
+build/
+dist/
+.idea/
+.claude/settings.local.json
